@@ -1,0 +1,1 @@
+## [:zap:팀규칙:zap:](https://github.com/hyeeyoung/wishboard-server/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
