@@ -15,9 +15,9 @@
 |refactor|리팩토링|
 
 ### Branch Name
-변경 기능 - category
+변경 기능
 
-ex. item-mod : 아이템의 코드 수정 작업을 진행한다. 
+ex. item : 아이템의 작업을 진행한다. 
 
 _main이 기본 메인 브랜치_
 _dev는 개발 브랜치_
@@ -25,7 +25,7 @@ _dev는 개발 브랜치_
 |
 dev
 | \
-|  item-mod
+|  item
 ```
 
 ## Merge
