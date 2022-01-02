@@ -15,16 +15,17 @@
 |refactor|리팩토링|
 
 ### Branch Name
-branchName-변경 사항
+변경 기능 - category
 
-ex. main-home-folder : home 화면 중 folder 작업을 진행한다. 
+ex. item-mod : 아이템의 코드 수정 작업을 진행한다. 
 
 _main이 기본 메인 브랜치_
+_dev는 개발 브랜치_
 ```
 |
-main
+dev
 | \
-|  main-home-folder
+|  item-mod
 ```
 
 ## Merge
